@@ -1,0 +1,14 @@
+<svg viewBox="0 0 24 24" width="28" height="28" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="9" cy="12" r="6" stroke="url(#logoGrad1)" stroke-width="2.5"/>
+  <circle cx="15" cy="12" r="6" stroke="url(#logoGrad2)" stroke-width="2.5" stroke-dasharray="32 8"/>
+  <defs>
+    <linearGradient id="logoGrad1" x1="3" y1="6" x2="15" y2="18">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+    <linearGradient id="logoGrad2" x1="9" y1="6" x2="21" y2="18">
+      <stop offset="0%" stop-color="#F97316"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+</svg>
